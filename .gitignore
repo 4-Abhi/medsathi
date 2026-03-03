@@ -1,0 +1,38 @@
+# Dependencies
+/node_modules/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Databases
+database.sqlite
+
+# OS and IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Diagnostics and Documentation (as requested)
+docs/
+diagnostics/
+
+# Log files
+*.log
+*_output.txt
+final_check.txt
+final_final_check.txt
+final_tsc_output.txt
+user_diag.txt

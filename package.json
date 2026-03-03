@@ -1,0 +1,22 @@
+{
+  "name": "clinic-reminder",
+  "version": "1.0.0",
+  "description": "Unified runner for ClinicReminder SaaS application",
+  "main": "index.js",
+  "scripts": {
+    "backend": "cd backend && node server.js",
+    "backend-dev": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend-dev\" \"npm run frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "lint": "npm run lint --prefix backend && npm run lint --prefix frontend",
+    "prepare": "husky install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "husky": "^8.0.0"
+  }
+}
